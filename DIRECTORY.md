@@ -49,6 +49,7 @@
   * Queue
     * [Queue Operations](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/Queue/queue_operations.r)
   * [Trie](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/trie.r)
+  * [Union Find](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/union_find.r)
 
 ## Dynamic Programming
   * 0
@@ -89,6 +90,7 @@
   * [Armstrong Number](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/armstrong_number.r)
   * [Bisection Method](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/bisection_method.r)
   * [Catalan Numbers](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/catalan_numbers.r)
+  * [Collatz Conjecture](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/collatz_conjecture.r)
   * [Euclidean Distance](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/euclidean_distance.r)
   * [Extended Euclidean Algorithm](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/extended_euclidean_algorithm.r)
   * [Factorial](https://github.com/TheAlgorithms/R/blob/HEAD/mathematics/factorial.r)
@@ -125,6 +127,7 @@
 
 ## Searches
   * [Binary Search](https://github.com/TheAlgorithms/R/blob/HEAD/searches/binary_search.r)
+  * [Fibonacci Search](https://github.com/TheAlgorithms/R/blob/HEAD/searches/fibonacci_search.r)
   * [Jump Search](https://github.com/TheAlgorithms/R/blob/HEAD/searches/jump_search.r)
   * [Linear Search](https://github.com/TheAlgorithms/R/blob/HEAD/searches/linear_search.r)
   * [Rabin.Karp.String.Search](https://github.com/TheAlgorithms/R/blob/HEAD/searches/rabin.karp.string.search.r)
