@@ -58,17 +58,22 @@ sefr_fit <- function(X, y) {
   weights <- matrix(0, nrow = length(heads), ncol = ncol(Z), dimnames = list(heads, colnames(X)))
   bias <- setNames(numeric(length(heads)), heads)
 
+  class_ids <- match(y, classes)
+  class_counts <- tabulate(class_ids, nbins = length(classes))
+  class_sums <- rowsum(Z, group = class_ids, reorder = TRUE)
+  total_sums <- colSums(class_sums)
+  head_ids <- match(heads, classes)
+
   for (k in seq_along(heads)) {
-    is_pos <- y == heads[k]
-    p <- colMeans(Z[is_pos, , drop = FALSE])
-    n <- colMeans(Z[!is_pos, , drop = FALSE])
+    n_pos <- class_counts[head_ids[k]]
+    n_neg <- nrow(Z) - n_pos
+    pos_sum <- class_sums[head_ids[k], ]
+    p <- pos_sum / n_pos
+    n <- (total_sums - pos_sum) / n_neg
     denom <- p + n
     w <- ifelse(denom > 0, (p - n) / denom, 0)
-    s <- as.numeric(Z %*% w)
-    n_pos <- sum(is_pos)
-    n_neg <- sum(!is_pos)
     weights[k, ] <- w
-    bias[k] <- (n_neg * mean(s[is_pos]) + n_pos * mean(s[!is_pos])) / (n_pos + n_neg)
+    bias[k] <- (n_neg * sum(p * w) + n_pos * sum(n * w)) / (n_pos + n_neg)
   }
 
   list(classes = classes, weights = weights, bias = bias,
