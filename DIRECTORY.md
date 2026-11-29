@@ -48,6 +48,7 @@
     * [Stack Operations](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/Stack/stack_operations.r)
   * Queue
     * [Queue Operations](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/Queue/queue_operations.r)
+  * [Trie](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/trie.r)
   * [Union Find](https://github.com/TheAlgorithms/R/blob/HEAD/data_structures/union_find.r)
 
 ## Dynamic Programming
